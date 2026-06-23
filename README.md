@@ -9,6 +9,8 @@ An **agentic AI system** for a Banking CRM, built on the **Google Agent Developm
 **Who it's for:** Relationship Managers at a retail bank who need to turn a vague targeting intent into an actionable, prioritized outreach list — without writing SQL or copy-pasting message templates.
 
 ## 2. Architecture Diagram
+<img width="1060" height="770" alt="banking_crm_Adk" src="https://github.com/user-attachments/assets/51b97a31-d96c-47bf-8efc-c32fd2f1a8d4" />
+
 
 ```
                           ┌────────────────────────────────────────┐
