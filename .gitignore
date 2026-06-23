@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+banking_crm.db
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+
+# Local tooling / scratch
+.claude/
+_dbg*.py
+_smoke*.py
+_run*.txt
